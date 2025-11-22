@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://byrsgaehfik4p"]
+
+[ext_resource type="Texture2D" uid="uid://bpqwbrnaqtjnn" path="res://Assets/1601.m10.i311.n029.S.c10.164511620 Seamless green grass vector pattern.jpg" id="1_l70dm"]
+
+[node name="Parallax2D" type="Parallax2D"]
+repeat_size = Vector2(160, 0)
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(1920, 1920)
+
+[node name="1601_m10_i311_n029_s_c10_164511620SeamlessGreenGrassVectorPattern" type="Sprite2D" parent="."]
+position = Vector2(94, 343)
+texture = ExtResource("1_l70dm")
+centered = false
